@@ -65,50 +65,50 @@ Quản trị truy cập vào phần Tài khoản (users) => Tùy biến dữ li�
    - Loại dữ liệu: Nhiều dòng (textarea)
 
 10. edutype
-   - Tiêu đề: Loại hình đào tạo
-   - Loại dữ liệu: Lựa chọn thả xuống (selectbox)
-   - Dữ liệu: Lấy dữ liệu từ CSDL
-   - Module: Quản lý danh mục
-   - Bảng dữ liệu: nv4_category_manager_edutype
-   - Cột làm key: id
-   - Cột làm tiêu đề: title
-   - Cột sắp xếp: weight
+    - Tiêu đề: Loại hình đào tạo
+    - Loại dữ liệu: Lựa chọn thả xuống (selectbox)
+    - Dữ liệu: Lấy dữ liệu từ CSDL
+    - Module: Quản lý danh mục
+    - Bảng dữ liệu: nv4_category_manager_edutype
+    - Cột làm key: id
+    - Cột làm tiêu đề: title
+    - Cột sắp xếp: weight
 
 11. address
-   - Tiêu đề: Địa chỉ liên hệ
-   - Loại dữ liệu: Một dòng (textbox)
+    - Tiêu đề: Địa chỉ liên hệ
+    - Loại dữ liệu: Một dòng (textbox)
 
 12. fb_twitter
-   - Tiêu đề: FB/Twitter
-   - Loại dữ liệu: Một dòng (textbox)
+    - Tiêu đề: FB/Twitter
+    - Loại dữ liệu: Một dòng (textbox)
 
 13. contactsocial
-   - Tiêu đề: Zalo/Messenger/Viber
-   - Loại dữ liệu: Một dòng (textbox)
+    - Tiêu đề: Zalo/Messenger/Viber
+    - Loại dữ liệu: Một dòng (textbox)
 
 14. branch
-   - Tiêu đề: Ngành học
-   - Loại dữ liệu: Lựa chọn thả xuống (selectbox)
-   - Dữ liệu: Lấy dữ liệu từ CSDL
-   - Module: Quản lý danh mục
-   - Bảng dữ liệu: nv4_category_manager_branch
-   - Cột làm key: id
-   - Cột làm tiêu đề: title
-   - Cột sắp xếp: weight
+    - Tiêu đề: Ngành học
+    - Loại dữ liệu: Lựa chọn thả xuống (selectbox)
+    - Dữ liệu: Lấy dữ liệu từ CSDL
+    - Module: Quản lý danh mục
+    - Bảng dữ liệu: nv4_category_manager_branch
+    - Cột làm key: id
+    - Cột làm tiêu đề: title
+    - Cột sắp xếp: weight
 
 15. concernarea
-   - Tiêu đề: Lĩnh vực quan tâm
-   - Loại dữ liệu: Lựa chọn thả xuống (selectbox)
-   - Dữ liệu: Lấy dữ liệu từ CSDL
-   - Module: Quản lý danh mục
-   - Bảng dữ liệu: nv4_category_manager_concernarea
-   - Cột làm key: id
-   - Cột làm tiêu đề: title
-   - Cột sắp xếp: weight
+    - Tiêu đề: Lĩnh vực quan tâm
+    - Loại dữ liệu: Lựa chọn thả xuống (selectbox)
+    - Dữ liệu: Lấy dữ liệu từ CSDL
+    - Module: Quản lý danh mục
+    - Bảng dữ liệu: nv4_category_manager_concernarea
+    - Cột làm key: id
+    - Cột làm tiêu đề: title
+    - Cột sắp xếp: weight
 
 16. contactinfo
-   - Tiêu đề: Thông tin liên hệ
-   - Loại dữ liệu: Trình soạn thảo
+    - Tiêu đề: Thông tin liên hệ
+    - Loại dữ liệu: Trình soạn thảo
 
 > Chú ý: Các trường này không chọn vào phần hiển thị khi đăng ký.
 
