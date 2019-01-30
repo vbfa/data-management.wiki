@@ -111,3 +111,12 @@ Quản trị truy cập vào phần Tài khoản (users) => Tùy biến dữ li�
    - Loại dữ liệu: Trình soạn thảo
 
 > Chú ý: Các trường này không chọn vào phần hiển thị khi đăng ký.
+
+## Cài đặt module quản lý hội viên 
+
+Quản trị truy cập phần **Quản lý module => Thiết lập module mới** để thiết lập module member-manager
+
+## Sử dụng phần mềm
+
+Xem hướng dẫn sử dụng tại: https://github.com/vbfa/data-management/blob/master/documents/Huong-Dan-Quan-Tri-Phan-Mem-QLHV.docx
+
