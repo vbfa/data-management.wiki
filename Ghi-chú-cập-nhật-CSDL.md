@@ -45,7 +45,7 @@ CREATE TABLE IF NOT EXISTS nv4_category_manager_vnschool (
  status TINYINT(1) UNSIGNED NOT NULL DEFAULT '1' COMMENT 'Hiển thị, ẩn',
  weight SMALLINT(4) UNSIGNED NOT NULL DEFAULT '0' COMMENT 'Thứ tự',
  PRIMARY KEY (id), UNIQUE (title(190))
-) ENGINE=MyISAM;
+) ENGINE=InnoDB;
 
 CREATE TABLE IF NOT EXISTS nv4_category_manager_concernarea (
  id SMALLINT(4) UNSIGNED NOT NULL AUTO_INCREMENT,
@@ -54,5 +54,5 @@ CREATE TABLE IF NOT EXISTS nv4_category_manager_concernarea (
  status TINYINT(1) UNSIGNED NOT NULL DEFAULT '1' COMMENT 'Hiển thị, ẩn',
  weight SMALLINT(4) UNSIGNED NOT NULL DEFAULT '0' COMMENT 'Thứ tự',
  PRIMARY KEY (id), UNIQUE (title(190))
-) ENGINE=MyISAM;
+) ENGINE=InnoDB;
 ```
