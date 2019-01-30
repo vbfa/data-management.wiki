@@ -19,14 +19,14 @@ Quản trị truy cập vào phần Tài khoản (users) => Tùy biến dữ li�
    Loại dữ liệu: Một dòng (textbox)
 
 3. belgiumschool
-   Tiêu đề: Trường đã học tại Bỉ
-   Loại dữ liệu: Lựa chọn thả xuống (selectbox)
-   Dữ liệu: Lấy dữ liệu từ CSDL
-   Module: Quản lý danh mục
-   Bảng dữ liệu: nv4_category_manager_belgiumschool
-   Cột làm key: id
-   Cột làm tiêu đề: title
-   Cột sắp xếp: weight
+   - Tiêu đề: Trường đã học tại Bỉ
+   - Loại dữ liệu: Lựa chọn thả xuống (selectbox)
+   - Dữ liệu: Lấy dữ liệu từ CSDL
+   - Module: Quản lý danh mục
+   - Bảng dữ liệu: nv4_category_manager_belgiumschool
+   - Cột làm key: id
+   - Cột làm tiêu đề: title
+   - Cột sắp xếp: weight
 
 4. vnschool
    Tiêu đề: Trường đã học tại Việt Nam
