@@ -1,3 +1,15 @@
+### 31/01/2019
+
+Bổ sung một số trường thông tin
+
+```sql
+ALTER TABLE `nv4_member_manager_queue` 
+ADD `first_name` VARCHAR(100) NOT NULL DEFAULT '' AFTER `checknum`, 
+ADD `last_name` VARCHAR(100) NOT NULL DEFAULT '' AFTER `first_name`, 
+ADD `birthday` INT(11) UNSIGNED NOT NULL DEFAULT '0' AFTER `last_name`, 
+ADD `email` VARCHAR(100) NOT NULL DEFAULT '' COMMENT 'Thay đổi email mới' AFTER `birthday`;
+```
+
 ### 30/01/2019
 
 Thêm chức năng duyệt thông tin chỉnh sửa của hội viên qua phần mềm
