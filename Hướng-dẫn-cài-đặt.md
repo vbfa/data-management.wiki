@@ -118,5 +118,5 @@ Quản trị truy cập phần **Quản lý module => Thiết lập module mới
 
 ## Sử dụng phần mềm
 
-Xem hướng dẫn sử dụng tại: https://github.com/vbfa/data-management/blob/master/documents/Huong-Dan-Quan-Tri-Phan-Mem-QLHV.docx
+Xem hướng dẫn sử dụng tại: https://github.com/vbfa/data-management/blob/master/documents/Huong-Dan-Su-Dung-Phan-Mem-QLHV.docx
 
