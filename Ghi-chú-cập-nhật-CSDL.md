@@ -1,3 +1,11 @@
+### 05/03/2019
+
+Thay đổi chức năng yêu cầu chỉnh sửa thông tin ngoài site
+
+```sql
+ALTER TABLE `nv4_member_manager_queue` CHANGE `belgiumschool` `belgiumschool` VARCHAR(250) NOT NULL DEFAULT '' COMMENT 'Trường đã học tại Bỉ', CHANGE `learningtasks` `learningtasks` VARCHAR(250) NOT NULL DEFAULT '' COMMENT 'Nhiệm vụ học tập', CHANGE `branch` `branch` VARCHAR(250) NOT NULL DEFAULT '' COMMENT 'Ngành học', CHANGE `concernarea` `concernarea` VARCHAR(250) NOT NULL DEFAULT '' COMMENT 'Lĩnh vực quan tâm';
+```
+
 ### 31/01/2019
 
 Bổ sung một số trường thông tin
